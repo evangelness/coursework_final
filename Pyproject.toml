@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinic-registry-system"
+version = "1.0.0"
+description = "Консольна система обліку пацієнтів та планування прийомів у медичному закладі (ООП на Python)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Глінченко Даріна Дмитрівна" }
+]
+keywords = ["oop", "python", "clinic", "registry", "coursework"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Office/Business :: Scheduling",
+]
+dependencies = []
